@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Rogue&#39;s Simple Teleprompter</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teleprompter - Made by ROGUEST4R</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== CONTROL PANEL ===== -->
+  <div id="controls">
+    <textarea id="scriptInput" placeholder="Enter or load your script..."></textarea>
+    
+    <div id="buttons">
+      <button id="startBtn">▶ Start</button>
+      <button id="pauseBtn">⏯ Pause/Resume</button>
+      <button id="stopBtn">⏹ Stop</button>
+      <button id="resetBtn">🔄 Reset</button>
+    </div>
+
+    <div id="options">
+      <label for="speedRange">Speed:</label>
+      <input type="range" id="speedRange" min="1" max="15" value="3">
+      <label><input type="checkbox" id="mirrorToggle"> Mirror</label>
+    </div>
+
+    <div id="loaders">
+      <label for="fileUpload">Upload script:</label>
+      <input type="file" id="fileUpload" accept=".txt">
+
+      <label for="scriptSelector">Load preset:</label>
+      <select id="scriptSelector">
+        <option value="">-- Select a script --</option>
+        <option value="episode1.txt">Episode 1</option>
+        <option value="episode2.txt">Episode 2</option>
+        <option value="episode3.txt">Episode 3</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- ===== TELEPROMPTER TEXT ===== -->
+  <div id="prompter"></div>
+
+  <!-- ===== FOOTER SIGNATURE ===== -->
+  <footer>
+    Made by <a href="https://twitch.tv/ROGUEST4R" target="_blank">ROGUEST4R</a> on Twitch
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<!-- partial -->
+  <script  src="./script.js"></script>
+
+</body>
+</html>
